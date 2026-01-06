@@ -1,0 +1,12 @@
+{
+  "mse_cv_mean": 2.3097177947756922e-08,
+  "mse_cv_std": 4.6430610824538305e-11,
+  "cv_folds": 5,
+  "cv_type": "GroupKFold",
+  "group_col": "tx_hash",
+  "best_params": {
+    "max_depth": 16,
+    "min_samples_leaf": 3,
+    "n_estimators": 500
+  }
+}

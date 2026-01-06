@@ -1,0 +1,5 @@
+{
+  "mse_cv_mean": 1.7292434396825334e-08,
+  "cv_folds": 5,
+  "target_col": "network_fee_eth"
+}
